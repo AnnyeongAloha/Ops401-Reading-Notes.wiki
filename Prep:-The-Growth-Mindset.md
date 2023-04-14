@@ -1,5 +1,5 @@
 # Assignment Instructions
-##Read for understanding the assigned resources for this class and watch any assigned videos.
+## Read for understanding the assigned resources for this class and watch any assigned videos.
 ## Skim and bookmark the additional resources provided.
 ## Add a new page to your reading notes.
 ## Add a link to this new page under the Table of Contents for this course.
