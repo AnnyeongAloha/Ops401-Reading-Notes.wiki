@@ -1,0 +1,3 @@
+https://codefellows.github.io/common_curriculum/career_coaching/201/emotional-intelligence-assessment.html
+
+While taking the emotional intelligence assessment, I definitely have a strong sense of emotional intelligence. Being self-aware of my own emotions and how it affects others around me definitely has an effect on the dynamic of any social interactions or settings. When speaking or having a conversation with somebody, I pay attention to every detail, from their tone, body language and facial expressions used in that conversation. For the most part, I can say that I am an empath and can definitely feel some of the emotions that others express. 
