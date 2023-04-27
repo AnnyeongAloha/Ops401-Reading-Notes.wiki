@@ -19,5 +19,8 @@ PKI is almost like sharing the key that would open the gate to your front house,
 Any certificate authority can sign a certificate for any person or computer. Certificate authorities create or coerced to create certificates for parties they have no business vouching for. 
 
 Intelligence agencies may use fraudulent certificates for espionage, malware injection, and forging messages to disrupt or discredit adversaries. 
-Videos
+
+
+
+# Videos
 [Prof Messer Security+ PKI Components](https://www.youtube.com/watch?v=3yuad7_bszE)
